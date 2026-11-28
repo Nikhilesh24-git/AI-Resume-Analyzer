@@ -365,7 +365,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="relative z-10 w-full max-w-3xl mt-auto pt-12 pb-8 text-center border-t border-neutral-900">
         <p className="text-sm text-neutral-500 font-medium tracking-wide">
-          Made by <span className="text-pink-400/80">Prakul Patel</span>
+          Made by <span className="text-pink-400/80">T Nikhilesh Reddy</span>
         </p>
         <p className="text-[10px] text-neutral-600 mt-1 uppercase tracking-widest">
           Copyright © 2026 Fitly
