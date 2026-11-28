@@ -66,4 +66,4 @@ python app.py
 ```
 
 ## 📜 License & Attribution
-Made by **Prakul Patel** | Copyright © 2026 Fitly
+Made by **T Nikhilesh Reddy** | Copyright © 2026 Fitly
